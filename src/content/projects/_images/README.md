@@ -15,6 +15,9 @@ aksi hâlde Retina'da bulanık kalır.
 | `meydan-sport-club/` | `logo.png` | Müşterinin logosu: salon sitesindeki `public/images/logo/meydansport_logo.png` (497×495), kare olsun diye 495×495 kırpıldı |
 | `meydan-sport-club/` | `screen-*.png` | Bizim yaptığımız www.meydansportclub.com sitesinin telefon ekranları (2026-11-06, Playwright ile headless Chromium): 390×780 görünüm, DPR 2 (780×1560; panel ve İbadet Rehberim ekranlarıyla aynı 1:2 oran). Bölüm ekranlarında başlık, üstteki boşluk kadar (56 px) aşağıdan başlar |
 | `meydan-sport-club/` | `screen-home-desktop.png` | Kapak: aynı sitenin masaüstü ana sayfası (2026-11-06), 1024×700 görünüm, DPR 2 (2048×1400). Genişlik, sitenin masaüstü düzenine geçtiği en dar değer: panelde 640 px'e küçültülünce yazılar büyük kalsın diye. Panel yatay kapağın sağ ~%25'ini kestiği için başlık solda, fotoğraf kartı sağda kısmen görünür |
+| `zubeyir-dogan-mimarlik/` | `logo.png` | Müşterinin logosu: sitedeki `icons/Icon-512.png` (512×512, koyu zeminde beyaz ZD monogramı), olduğu gibi |
+| `zubeyir-dogan-mimarlik/` | `screen-*.png` | Bizim yaptığımız www.zubeyirdoganmimarlik.com sitesinin telefon ekranları (2026-12-01, Playwright ile headless Chrome): 390×780 görünüm, DPR 2 (780×1560). Bölüm etiketi sabit başlık çubuğunun hemen altında (~108 px) durur. `screen-project-viewer.png`, Weekend House kartına dokununca açılan büyük görünüm. Site Flutter ile yapıldığı için DPR 2'de tekerlek kaydırması yarıya iner: yeniden çekerken kaydırma miktarını iki katı verin |
+| `zubeyir-dogan-mimarlik/` | `screen-home-desktop.png` | Kapak: aynı sitenin masaüstü ana sayfası (2026-12-01), 1024×700 görünüm, DPR 2 (2048×1400), Meydan Sport Club kapağıyla aynı ölçü. Panel sağ ~%25'i kestiği için logo ve başlık solda tam görünür. Kayıpsız PNG, ama büyük kısmı fotoğraf olduğu için derlenen WebP ~640 KB (Meydan'ınki ~360 KB) |
 
 Seçim kuralı `src/assets/services/README.md` ile aynı: markası ya da
 işletme adı okunan kareler kullanılmaz. Bu yüzden elenen adaylar oldu: bir
@@ -28,3 +31,8 @@ görüntülerinde bu fotoğraflar sitenin bir parçası olarak küçük görün�
 o hâliyle bırakıldı, çünkü görüntü müşterinin sitesini olduğu gibi gösteriyor.
 Ekranlardaki ücretler 2026-11-06 tarihli; salon ücretleri değiştirirse
 ekranlar aynı ölçülerle yeniden çekilir.
+
+Zübeyir Doğan Mimarlık'ta da müşterinin adı ve logosu sayfanın konusu
+olduğu için kuralın dışında. Ekranlardaki proje fotoğrafları ofisin kendi
+sitesinde nasıl duruyorsa öyle görünüyor; ayrı bir fotoğraf alınmadı.
+Ofis sitedeki projeleri değiştirirse ekranlar aynı ölçülerle yeniden çekilir.

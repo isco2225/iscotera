@@ -162,6 +162,19 @@ Görseller canlı siteden alınan ekran görüntüleri; ölçüler ve kaynak
 - [ ] Salon ücretleri değişirse ekran görüntüleri aynı ölçülerle yeniden
       çekilir.
 
+### Zübeyir Doğan Mimarlık ürün sayfası
+
+İstanbul'daki mimarlık ofisi için yaptığımız sitenin vaka sayfası
+(2026-12-01). Görseller canlı siteden alınan ekran görüntüleri; ölçüler ve
+kaynak `src/content/projects/_images/README.md` dosyasında.
+
+- [ ] İsteğe bağlı: ofisten onaylı, gerçek bir görüş gelirse `testimonials`
+      alanına girer.
+- [ ] İsteğe bağlı: doğrulanmış bir sonuç gelirse `results` alanına en fazla
+      üç madde olarak girer.
+- [ ] Ofis sitedeki projeleri değiştirirse ekran görüntüleri aynı ölçülerle
+      yeniden çekilir.
+
 ### Site geneli
 
 - [x] Logo + favicon (İ monogramı: siyah zemin, beyaz gövde, kırmızı nokta)
